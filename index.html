@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="NutriBox Escolar: loncheras saludables para estudiantes dominicanos. Menus semanales, control de alergias y suscripcion por familia." />
+  <meta name="theme-color" content="#3f9142" />
+  <title>NutriBox Escolar | Loncheras saludables para estudiantes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="logo.png" type="image/png" />
+</head>
+
+<body>
+
+  <header class="site-header" id="inicio">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="NutriBox Escolar - inicio">
+        <img src="logo.png" alt="Logo de NutriBox Escolar: lonchera con frutas y vegetales" class="brand-logo" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegacion" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Navegacion principal">
+        <ul>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#menu">Menu semanal</a></li>
+          <li><a href="#seguridad">Seguridad</a></li>
+          <li><a href="#suscripcion">Calculadora</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto" class="nav-cta">Solicitar plan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="propuesta" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <span class="pill">🌱 100% saludable y balanceado</span>
+        <h1 id="hero-title">Loncheras saludables que tus hijos <span class="hl">si quieren comer</span></h1>
+        <p>
+          En <strong>NutriBox Escolar</strong> preparamos y entregamos loncheras nutritivas
+          directamente en el centro educativo. Controlamos alergias, adaptamos menus por edad
+          y simplificamos todo en una sola suscripcion familiar.
+        </p>
+        <div class="hero-actions">
+          <a href="#planes" class="btn btn-primary">Ver planes de lonchera</a>
+          <a href="#suscripcion" class="btn btn-ghost">Calcular mi suscripcion</a>
+        </div>
+        <ul class="hero-badges">
+          <li><strong>+1,200</strong> loncheras semanales</li>
+          <li><strong>18</strong> centros educativos</li>
+          <li><strong>98%</strong> familias satisfechas</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="hero-lonchera.png"
+          alt="Lonchera escolar colorida con frutas frescas, vegetales y sandwich integral" />
+      </figure>
+    </section>
+
+    <section class="values" aria-label="Ventajas de NutriBox Escolar">
+      <article class="value-card">
+        <div class="value-icon" aria-hidden="true">🥗</div>
+        <h3>Menus balanceados</h3>
+        <p>Disenados con guias nutricionales para energia y concentracion en clase.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-icon" aria-hidden="true">🚫</div>
+        <h3>Control de alergias</h3>
+        <p>Registramos restricciones y marcamos cada plato para evitar riesgos.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-icon" aria-hidden="true">🚚</div>
+        <h3>Entrega puntual</h3>
+        <p>Rutas coordinadas con el horario de cada escuela, sin retrasos.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-icon" aria-hidden="true">👨‍👩‍👧‍👦</div>
+        <h3>Una sola suscripcion</h3>
+        <p>Gestiona varios hijos, planes y pagos desde un mismo lugar.</p>
+      </article>
+    </section>
+
+    <section class="planes" id="planes" aria-labelledby="planes-title">
+      <div class="section-head">
+        <h2 id="planes-title">Planes de lonchera</h2>
+        <p>Elige segun la edad y las necesidades de tu hijo. Puedes filtrar por tipo de necesidad.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar planes por necesidad">
+        <button class="filtro-btn is-active" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="regular">Regular</button>
+        <button class="filtro-btn" data-filtro="deportivo">Deportivo</button>
+        <button class="filtro-btn" data-filtro="sin-lactosa">Sin lactosa</button>
+        <button class="filtro-btn" data-filtro="bajo-azucar">Bajo azucar</button>
+      </div>
+
+      <div class="planes-grid" id="planesGrid">
+
+        <article class="plan-card" data-categoria="regular bajo-azucar">
+          <span class="plan-tag tag-regular">Regular</span>
+          <h3>NutriKids</h3>
+          <p class="plan-target">Recomendado para: <strong>Nivel basico (5-10 anos)</strong></p>
+          <p class="plan-price">RD$ 1,250 <span>/ semana</span></p>
+          <ul class="plan-features">
+            <li>Frecuencia: 5 dias</li>
+            <li>Porciones para edades tempranas</li>
+            <li>Fruta fresca diaria</li>
+          </ul>
+          <p class="plan-benefit">Beneficio: energia estable para toda la jornada escolar.</p>
+          <div class="plan-detalle" hidden>
+            <h4>Detalle nutricional</h4>
+            <ul>
+              <li>Calorias promedio: 420 kcal</li>
+              <li>Proteina: 18 g · Fibra: 6 g</li>
+              <li>Azucar anadida: baja</li>
+            </ul>
+          </div>
+          <div class="plan-actions">
+            <button class="btn btn-outline btn-toggle" aria-expanded="false">Ver detalles nutricionales</button>
+            <a href="#contacto" class="btn btn-primary btn-elegir" data-plan="NutriKids">Elegir plan</a>
+          </div>
+        </article>
+
+        <article class="plan-card destacado" data-categoria="deportivo regular">
+          <span class="plan-badge">Mas elegido</span>
+          <span class="plan-tag tag-deportivo">Deportivo</span>
+          <h3>NutriActive</h3>
+          <p class="plan-target">Recomendado para: <strong>Nivel medio y deportistas (11-17 anos)</strong></p>
+          <p class="plan-price">RD$ 1,690 <span>/ semana</span></p>
+          <ul class="plan-features">
+            <li>Frecuencia: 5 dias</li>
+            <li>Porcion extra de proteina</li>
+            <li>Snack post-entrenamiento</li>
+          </ul>
+          <p class="plan-benefit">Beneficio: mayor recuperacion y rendimiento fisico.</p>
+          <div class="plan-detalle" hidden>
+            <h4>Detalle nutricional</h4>
+            <ul>
+              <li>Calorias promedio: 620 kcal</li>
+              <li>Proteina: 32 g · Fibra: 8 g</li>
+              <li>Carbohidratos complejos altos</li>
+            </ul>
+          </div>
+          <div class="plan-actions">
+            <button class="btn btn-outline btn-toggle" aria-expanded="false">Ver detalles nutricionales</button>
+            <a href="#contacto" class="btn btn-primary btn-elegir" data-plan="NutriActive">Elegir plan</a>
+          </div>
+        </article>
+
+        <article class="plan-card" data-categoria="sin-lactosa bajo-azucar">
+          <span class="plan-tag tag-especial">Sin lactosa</span>
+          <h3>NutriCare</h3>
+          <p class="plan-target">Recomendado para: <strong>Ninos con restricciones alimentarias</strong></p>
+          <p class="plan-price">RD$ 1,540 <span>/ semana</span></p>
+          <ul class="plan-features">
+            <li>Frecuencia: 5 dias</li>
+            <li>Libre de lactosa y bajo en azucar</li>
+            <li>Etiquetado de alergenos</li>
+          </ul>
+          <p class="plan-benefit">Beneficio: alimentacion segura y personalizada.</p>
+          <div class="plan-detalle" hidden>
+            <h4>Detalle nutricional</h4>
+            <ul>
+              <li>Calorias promedio: 450 kcal</li>
+              <li>Proteina: 20 g · Fibra: 7 g</li>
+              <li>Sin lacteos · Azucar anadida: muy baja</li>
+            </ul>
+          </div>
+          <div class="plan-actions">
+            <button class="btn btn-outline btn-toggle" aria-expanded="false">Ver detalles nutricionales</button>
+            <a href="#contacto" class="btn btn-primary btn-elegir" data-plan="NutriCare">Elegir plan</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult" hidden>No hay planes para este filtro. Prueba otra categoria.</p>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="section-head">
+        <h2 id="menu-title">Menu de la semana</h2>
+        <p>Galeria informativa: cada dia combina proteina, vegetales, fruta y un carbohidrato saludable.</p>
+      </div>
+      <div class="galeria">
+        <figure class="galeria-item">
+          <img src="menu-lunes.png" alt="Lonchera del lunes: wrap integral de pavo, manzana, zanahoria y yogur" />
+          <figcaption><strong>Lunes</strong> · Wrap integral de pavo</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="menu-martes.png" alt="Lonchera del martes: ensalada de frutas, galletas integrales con queso y pepino" />
+          <figcaption><strong>Martes</strong> · Ensalada de frutas y snacks</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="menu-miercoles.png" alt="Lonchera del miercoles: arroz integral con pollo, brocoli y naranja" />
+          <figcaption><strong>Miercoles</strong> · Arroz integral con pollo</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="menu-jueves.png" alt="Lonchera del jueves: ensalada de pasta integral, guineo y barra de granola" />
+          <figcaption><strong>Jueves</strong> · Pasta integral y fruta</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="menu-viernes.png" alt="Lonchera del viernes: quesadilla de vegetales, aguacate, arandanos y batido" />
+          <figcaption><strong>Viernes</strong> · Quesadilla de vegetales</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="seguridad" id="seguridad" aria-labelledby="seguridad-title">
+      <figure class="seguridad-media">
+        <img src="seguridad-cocina.png"
+          alt="Chef preparando loncheras saludables con guantes en una cocina limpia e higienica" />
+      </figure>
+      <div class="seguridad-text">
+        <h2 id="seguridad-title">Seguridad alimentaria y transparencia</h2>
+        <p>Cada lonchera se prepara bajo estrictos protocolos de higiene y cadena de frio. Asi cuidamos la salud de cada estudiante.</p>
+        <ul class="check-list">
+          <li>Cocina certificada y personal capacitado.</li>
+          <li>Trazabilidad de ingredientes y alergenos.</li>
+          <li>Empaques sellados y reutilizables.</li>
+          <li>Control de temperatura hasta la entrega.</li>
+        </ul>
+        <div class="video-wrap">
+          <video controls preload="metadata" poster="seguridad-cocina.png"
+            aria-label="Video breve sobre la preparacion higienica de las loncheras">
+            <source src="preparacion.mp4" type="video/mp4" />
+            Tu navegador no soporta video HTML5. Puedes ver el proceso en nuestras redes.
+          </video>
+          <p class="video-cap">▶ Video: asi preparamos cada lonchera (30 s).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="suscripcion" id="suscripcion" aria-labelledby="susc-title">
+      <div class="section-head">
+        <h2 id="susc-title">Calculadora de suscripcion</h2>
+        <p>Estima tu costo segun cantidad de hijos, plan y frecuencia semanal.</p>
+      </div>
+      <div class="calc-wrap">
+        <form class="calc-form" id="calcForm" novalidate>
+          <div class="field">
+            <label for="hijos">Cantidad de hijos</label>
+            <input type="number" id="hijos" min="1" max="6" value="1" inputmode="numeric" />
+          </div>
+          <div class="field">
+            <label for="planCalc">Plan</label>
+            <select id="planCalc">
+              <option value="1250">NutriKids — RD$ 1,250/sem</option>
+              <option value="1690">NutriActive — RD$ 1,690/sem</option>
+              <option value="1540">NutriCare — RD$ 1,540/sem</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="frecuencia">Dias por semana</label>
+            <select id="frecuencia">
+              <option value="3">3 dias</option>
+              <option value="5" selected>5 dias (semana completa)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="periodo">Periodo</label>
+            <select id="periodo">
+              <option value="1">Semanal</option>
+              <option value="4">Mensual (4 semanas)</option>
+            </select>
+          </div>
+        </form>
+        <aside class="calc-result" aria-live="polite">
+          <p class="calc-label">Costo estimado</p>
+          <p class="calc-total" id="calcTotal">RD$ 6,250</p>
+          <p class="calc-detail" id="calcDetail">1 hijo · NutriKids · 5 dias · semanal</p>
+          <p class="calc-note">* Familias con 2+ hijos reciben 10% de descuento aplicado automaticamente.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="testimonios" id="testimonios" aria-labelledby="test-title">
+      <div class="section-head">
+        <h2 id="test-title">Familias que confian en nosotros</h2>
+      </div>
+      <div class="test-grid">
+        <blockquote class="test-card">
+          <div class="test-head">
+            <img src="mama-1.png" alt="Foto de Carla Jimenez, madre de familia" />
+            <div><cite>Carla Jimenez</cite><span>Mama de 2 estudiantes</span></div>
+          </div>
+          <p>"Antes coordinaba todo por WhatsApp. Ahora gestiono a mis dos hijos en un solo lugar y llegan puntuales."</p>
+        </blockquote>
+        <blockquote class="test-card">
+          <div class="test-head">
+            <img src="mama-2.png" alt="Foto de Rosa Pena, madre de familia" />
+            <div><cite>Rosa Pena</cite><span>Mama con hijo alergico</span></div>
+          </div>
+          <p>"El control de alergias me da tranquilidad. Cada lonchera viene etiquetada y sin lactosa."</p>
+        </blockquote>
+        <blockquote class="test-card">
+          <div class="test-head">
+            <img src="directora.png" alt="Foto de Ana Gomez, directora escolar" />
+            <div><cite>Ana Gomez</cite><span>Directora, Colegio San Rafael</span></div>
+          </div>
+          <p>"La coordinacion de rutas con nuestro horario ha sido excelente. Muy recomendados."</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>¿Como manejan las alergias alimentarias?</summary>
+          <p>Registras las restricciones en el formulario y cada lonchera se etiqueta y prepara en area controlada.</p>
+        </details>
+        <details>
+          <summary>¿Puedo suscribir a varios hijos?</summary>
+          <p>Si. Una sola cuenta gestiona varios estudiantes y las familias con 2+ hijos reciben descuento.</p>
+        </details>
+        <details>
+          <summary>¿Como se realizan las entregas?</summary>
+          <p>Coordinamos rutas segun el horario de cada centro educativo para entregar antes del recreo.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto" aria-labelledby="cont-title">
+      <div class="section-head">
+        <h2 id="cont-title">Solicita tu plan</h2>
+        <p>Completa el formulario y te contactaremos para activar la suscripcion.</p>
+      </div>
+
+      <form class="form-solicitud" id="formSolicitud" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej.: Maria Fernandez" />
+          <small class="error" data-for="nombre"></small>
+        </div>
+
+        <div class="field">
+          <label for="telefono">Telefono *</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ej.: 809-555-1234" />
+          <small class="error" data-for="telefono"></small>
+        </div>
+
+        <div class="field">
+          <label for="correo">Correo electronico *</label>
+          <input type="email" id="correo" name="correo" placeholder="Ej.: maria@correo.com" />
+          <small class="error" data-for="correo"></small>
+        </div>
+
+        <div class="field">
+          <label for="centro">Centro educativo *</label>
+          <input type="text" id="centro" name="centro" placeholder="Ej.: Colegio San Rafael" />
+          <small class="error" data-for="centro"></small>
+        </div>
+
+        <div class="field">
+          <label for="planSel">Plan de interes *</label>
+          <select id="planSel" name="planSel">
+            <option value="">Selecciona un plan</option>
+            <option value="NutriKids">NutriKids</option>
+            <option value="NutriActive">NutriActive</option>
+            <option value="NutriCare">NutriCare</option>
+          </select>
+          <small class="error" data-for="planSel"></small>
+        </div>
+
+        <div class="field field-full">
+          <label for="restricciones">Restricciones alimentarias / alergias *</label>
+          <textarea id="restricciones" name="restricciones" rows="3"
+            placeholder="Ej.: alergia al mani, sin lactosa, o escribe 'Ninguna'"></textarea>
+          <small class="error" data-for="restricciones"></small>
+        </div>
+
+        <div class="field field-full">
+          <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+        </div>
+
+        <div class="confirmacion" id="confirmacion" hidden aria-live="polite"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Logo NutriBox Escolar" class="footer-logo" />
+        <p>Loncheras saludables para estudiantes dominicanos. Nutricion, seguridad y puntualidad.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Enlaces del pie de pagina">
+        <h3>Navegacion</h3>
+        <ul>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#menu">Menu semanal</a></li>
+          <li><a href="#suscripcion">Calculadora</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Contacto</h3>
+        <p>📍 Santo Domingo, R.D.</p>
+        <p>📞 809-555-1234</p>
+        <p>✉ hola@nutriboxescolar.do</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 NutriBox Escolar (empresa ficticia). Proyecto academico — Programacion Web | Multimedia.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
